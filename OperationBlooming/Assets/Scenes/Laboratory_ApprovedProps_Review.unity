@@ -915,6 +915,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1550419318378662854, guid: c4f3a8fa276997c4b9927abb2ad07077, type: 3}
+      propertyPath: initialLiquid
+      value: 
+      objectReference: {fileID: 11400000, guid: 90d928b4c22bb3f4f998475ed5cf71cf, type: 2}
     - target: {fileID: 6923997368327104468, guid: c4f3a8fa276997c4b9927abb2ad07077, type: 3}
       propertyPath: m_Name
       value: BasicFlask (1)
@@ -1199,6 +1203,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1550419318378662854, guid: c4f3a8fa276997c4b9927abb2ad07077, type: 3}
+      propertyPath: initialLiquid
+      value: 
+      objectReference: {fileID: 11400000, guid: f07eea11777457448bac8cd4a44a56c9, type: 2}
     - target: {fileID: 6923997368327104468, guid: c4f3a8fa276997c4b9927abb2ad07077, type: 3}
       propertyPath: m_Name
       value: BasicFlask (2)
@@ -2738,6 +2746,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1550419318378662854, guid: c4f3a8fa276997c4b9927abb2ad07077, type: 3}
+      propertyPath: initialLiquid
+      value: 
+      objectReference: {fileID: 11400000, guid: 85afe79b78d60ca4397af24e01ba3d38, type: 2}
     - target: {fileID: 6923997368327104468, guid: c4f3a8fa276997c4b9927abb2ad07077, type: 3}
       propertyPath: m_Name
       value: BasicFlask
