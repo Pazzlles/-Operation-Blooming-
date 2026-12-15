@@ -29,7 +29,7 @@ public static class EmergencyTimerSetup
             Layout(timer.timeLabel, .035f, .22f, .965f, .78f, 280);
             timer.timeLabel.characterSpacing = 0;
             timer.timeLabel.color = Color.white;
-            timer.timeLabel.text = "00:30";
+            timer.timeLabel.text = "01:30";
             Layout(timer.statusLabel, .05f, .12f, .95f, .25f, 48);
             timer.statusLabel.text = "TIME REMAINING";
             var track = root.transform.Find("Progress track").GetComponent<RectTransform>();
