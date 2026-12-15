@@ -79,11 +79,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eb3d9ae484ec7f3478873df8569c4d5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EmergencyCountdown
-  durationSeconds: 30
+  durationSeconds: 90
   timeLabel: {fileID: 2934084407423298535}
   statusLabel: {fileID: 5302446774270627442}
   progressFill: {fileID: 8652545086578688045}
   warningLine: {fileID: 7393761541472041664}
+  hudOverlayShader: {fileID: 4800000, guid: a02a7d8c237544f1962732b55a9aebf1, type: 3}
 --- !u!1 &2995827260612288247
 GameObject:
   m_ObjectHideFlags: 0
@@ -587,7 +588,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 00:30
+  m_text: 01:30
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
