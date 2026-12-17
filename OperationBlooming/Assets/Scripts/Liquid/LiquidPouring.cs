@@ -39,6 +39,9 @@ public sealed class LiquidPouring : MonoBehaviour
 	[SerializeField] private bool isPouring;
 	[SerializeField] private float flowReadoutMlPerSecond;
 
+	[Header("Pouring Audio")]
+	[SerializeField] private AudioSource pourAudioSource;
+
 	private void Awake()
 	{
 		if (container == null) container = GetComponent<LiquidContainer>();
@@ -48,9 +51,20 @@ public sealed class LiquidPouring : MonoBehaviour
 
 	private void LateUpdate()
 	{
-		ResetFlowReadout();
-		UpdatePouring();
-		if (!isPouring) particleCarry = 0f;
+    ResetFlowReadout();
+    UpdatePouring();
+
+    if (!isPouring)
+        particleCarry = 0f;
+
+    if (pourAudioSource != null)
+    	{
+        if (isPouring && !pourAudioSource.isPlaying)
+            pourAudioSource.Play();
+
+        else if (!isPouring && pourAudioSource.isPlaying)
+            pourAudioSource.Stop();
+    	}
 	}
 
 	private void UpdatePouring()

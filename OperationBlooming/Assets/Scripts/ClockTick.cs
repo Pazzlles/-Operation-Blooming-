@@ -6,6 +6,17 @@ public class ClockTick : MonoBehaviour
 {
     public AudioSource audioSource;
 
+    void Start()
+    {
+        StartCoroutine(WaitBeforeTicking());
+    }
+
+    IEnumerator WaitBeforeTicking()
+    {
+        yield return new WaitForSeconds(60f);
+        StartTicking();
+    }
+
     public void StartTicking()
     {
         StopAllCoroutines();
@@ -16,14 +27,14 @@ public class ClockTick : MonoBehaviour
     {
         float elapsed = 0f;
 
-        while (elapsed < 10f)
+        while (elapsed < 30f)
         {
-            float remaining = 10f - elapsed;
+            float remaining = 30f - elapsed;
             float interval;
 
-            if (remaining > 6f)
+            if (remaining > 15f)
                 interval = 1f;
-            else if (remaining > 3f)
+            else if (remaining > 5f)
                 interval = 0.7f;
             else
                 interval = 0.4f;
@@ -32,6 +43,7 @@ public class ClockTick : MonoBehaviour
 
             float wait = Mathf.Min(interval, remaining);
             yield return new WaitForSeconds(wait);
+
             elapsed += wait;
         }
     }
