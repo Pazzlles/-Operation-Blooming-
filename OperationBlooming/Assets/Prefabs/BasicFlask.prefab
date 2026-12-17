@@ -5326,9 +5326,10 @@ GameObject:
   - component: {fileID: 845801049666076408}
   - component: {fileID: 1550419318378662854}
   - component: {fileID: 7529736478612389292}
-  - component: {fileID: 7535924955718528870}
   - component: {fileID: 7328540355333342376}
   - component: {fileID: 7979506216365609273}
+  - component: {fileID: 8449180638996213645}
+  - component: {fileID: 3555506150287229220}
   m_Layer: 0
   m_Name: BasicFlask
   m_TagString: Untagged
@@ -5460,27 +5461,6 @@ MonoBehaviour:
   particleSpeed: 1
   isPouring: 0
   flowReadoutMlPerSecond: 0
---- !u!65 &7535924955718528870
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6923997368327104468}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 1.6149591, y: 2.2249024, z: 1.7}
-  m_Center: {x: -0.14252059, y: 1.0459956, z: 0}
 --- !u!54 &7328540355333342376
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -5638,6 +5618,50 @@ MonoBehaviour:
   m_LimitAngularVelocity: 0
   m_MaxLinearVelocityDelta: 10
   m_MaxAngularVelocityDelta: 20
+--- !u!136 &8449180638996213645
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6923997368327104468}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 0.9371543
+  m_Height: 2.2965436
+  m_Direction: 1
+  m_Center: {x: -0.15999973, y: 1.1516056, z: -0.12000002}
+--- !u!65 &3555506150287229220
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6923997368327104468}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.6637895, y: 0.6468196, z: 0.694018}
+  m_Center: {x: -0.14458835, y: 0.32081866, z: -0.12518078}
 --- !u!1 &7072961619422933388
 GameObject:
   m_ObjectHideFlags: 0
