@@ -470,7 +470,7 @@ MonoBehaviour:
   emptyToleranceMl: 0.01
   hitMask:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 192
   maxPourDistance: 1.2
   syncPhysicsTransforms: 1
   streamParticles: {fileID: 5945180864794605178}
