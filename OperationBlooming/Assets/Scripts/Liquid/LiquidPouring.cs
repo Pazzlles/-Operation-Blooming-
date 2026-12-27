@@ -6,6 +6,9 @@ using UnityEngine;
 [RequireComponent(typeof(LiquidContainer))]
 public sealed class LiquidPouring : MonoBehaviour
 {
+	[Range(0f, 1f)]
+	[SerializeField] private float particleOpacityMultiplier = 0.2f;
+
 	[Header("Source")]
 	[SerializeField] private LiquidContainer container;
 	[SerializeField] private Transform pourMouth;
@@ -39,9 +42,6 @@ public sealed class LiquidPouring : MonoBehaviour
 	[SerializeField] private bool isPouring;
 	[SerializeField] private float flowReadoutMlPerSecond;
 
-	[Header("Pouring Audio")]
-	[SerializeField] private AudioSource pourAudioSource;
-
 	private void Awake()
 	{
 		if (container == null) container = GetComponent<LiquidContainer>();
@@ -51,20 +51,9 @@ public sealed class LiquidPouring : MonoBehaviour
 
 	private void LateUpdate()
 	{
-    ResetFlowReadout();
-    UpdatePouring();
-
-    if (!isPouring)
-        particleCarry = 0f;
-
-    if (pourAudioSource != null)
-    	{
-        if (isPouring && !pourAudioSource.isPlaying)
-            pourAudioSource.Play();
-
-        else if (!isPouring && pourAudioSource.isPlaying)
-            pourAudioSource.Stop();
-    	}
+		ResetFlowReadout();
+		UpdatePouring();
+		if (!isPouring) particleCarry = 0f;
 	}
 
 	private void UpdatePouring()
@@ -90,10 +79,12 @@ public sealed class LiquidPouring : MonoBehaviour
 		if (requested <= 0) return;
 
 		if (syncPhysicsTransforms) Physics.SyncTransforms();
-		LiquidContainer receiver = FindReceiver(lip, out Vector3 end);
+		LiquidContainer receiver = FindReceiver(lip, out Vector3 end, out LiquidMixingChecker target);
 		Color color = container.MixedColor;
 		float opacity = container.MixedOpacity;
-		double removed = container.PourTo(receiver, requested, out _);
+		double removed = target != null
+			? container.PourToTarget(target, requested, out _)
+			: container.PourTo(receiver, requested, out _);
 		if (removed <= 0) return;
 
 		isPouring = true;
@@ -112,8 +103,9 @@ public sealed class LiquidPouring : MonoBehaviour
 		return pourMouth.position - (right * a + forward * b) / length;
 	}
 
-	private LiquidContainer FindReceiver(Vector3 lip, out Vector3 end)
+	private LiquidContainer FindReceiver(Vector3 lip, out Vector3 end, out LiquidMixingChecker target)
 	{
+		target = null;
 		Vector3 start = lip + Vector3.down * 0.0001f;
 		end = lip + Vector3.down * maxPourDistance;
 		RaycastHit[] hits = Physics.RaycastAll(start, Vector3.down, maxPourDistance,
@@ -129,6 +121,14 @@ public sealed class LiquidPouring : MonoBehaviour
 			end = hit.point;
 		}
 		if (nearest == null) return null;
+		// The closest collider blocks the stream, as before. A special target
+		// does not need a LiquidContainer or LiquidReceiver.
+		LiquidMixingChecker candidate = nearest.GetComponentInParent<LiquidMixingChecker>();
+		if (candidate != null)
+		{
+			if (candidate.CanReceiveFrom(container)) target = candidate;
+			return null;
+		}
 		LiquidReceiver receiver = nearest.GetComponent<LiquidReceiver>();
 		return receiver != null ? receiver.GetReceiver(container) : null;
 	}
@@ -190,7 +190,9 @@ public sealed class LiquidPouring : MonoBehaviour
 		// Limit catch-up work after an unusually long frame.
 		int first = Mathf.Max(0, due - 512);
 		float diameter = Mathf.Max(0.0001f, streamWidth * strength);
-		color.a = Mathf.Clamp01(opacity);
+		color.a = Mathf.Clamp01(
+			opacity * particleOpacityMultiplier
+		);
 
 		for (int i = first; i < due; i++)
 		{
