@@ -307,6 +307,8 @@ MonoBehaviour:
   appearance: {fileID: 7537611885120940495}
   currentVolumeReadout: 0
   spilledVolumeReadout: 0
+  appliedVolumeReadout: 0
+  compositionReadout: []
   mixedColorReadout: {r: 0, g: 0, b: 0, a: 0}
   mixedOpacityReadout: 0
 --- !u!114 &936080406056176490
@@ -321,6 +323,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4cd3d0b3ebbbcb34aabb404470a2c2ad, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LiquidPouring
+  particleOpacityMultiplier: 0.03
   container: {fileID: 4109569003390273074}
   pourMouth: {fileID: 2808273817023978964}
   mouthRadius: 0.03
