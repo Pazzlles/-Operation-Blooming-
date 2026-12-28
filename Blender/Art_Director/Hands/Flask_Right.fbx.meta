@@ -1,0 +1,48 @@
+fileFormatVersion: 2
+guid: ee7f9acbcbe455489729b62c83e8ee5c
+ModelImporter:
+  serializedVersion: 24300
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Skin | Pale rose"
+    second: {fileID: 2100000, guid: 6bd132e7c915584086f408722fc201ff, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Nails | Skin tone"
+    second: {fileID: 2100000, guid: 841355bfdc995f57aaf8a8bae59dc65b, type: 2}
+  materials:
+    materialImportMode: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  meshes:
+    fileIdsGeneration: 2
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    importCameras: 0
+    importLights: 0
+    bakeAxisConversion: 0
+    preserveHierarchy: 1
+    useFileScale: 1
+    useFileUnits: 1
+    importBlendShapes: 1
+    weldVertices: 1
+    indexFormat: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+  importAnimation: 1
+  animationType: 2
+  avatarSetup: 0
+  userData:
+  assetBundleName:
+  assetBundleVariant:

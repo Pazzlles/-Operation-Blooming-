@@ -1,0 +1,72 @@
+fileFormatVersion: 2
+guid: 279311dd53bb58cfb32c5d276c8feb97
+ModelImporter:
+  serializedVersion: 24300
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Cyan_Signal
+    second: {fileID: 2100000, guid: df1c733e813a55cc9a6d8e98cbc46aac, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Cool_Brushed_Silver
+    second: {fileID: 2100000, guid: 15493c28c2fc5f35be21d9a1b2e661c7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Deep_Navy_Anodized
+    second: {fileID: 2100000, guid: c2546967759c5df09c29764c99e10030, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Polished_Steel_Edges
+    second: {fileID: 2100000, guid: 5705a51882715a5ea98c016137dd072d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Graphite_Gasket
+    second: {fileID: 2100000, guid: 0e3a82a021a757149872aeb6679ab2ca, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Blue_Titanium
+    second: {fileID: 2100000, guid: db85643691925295924bb925db78c66b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Ceiling_Light_Diffuser
+    second: {fileID: 2100000, guid: 75e316fc631d567eacb173f33f8cdf7e, type: 2}
+  materials:
+    materialImportMode: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  meshes:
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    importCameras: 0
+    importLights: 0
+    bakeAxisConversion: 0
+    preserveHierarchy: 1
+    useFileScale: 1
+    useFileUnits: 1
+    importBlendShapes: 0
+    weldVertices: 1
+    indexFormat: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+  importAnimation: 0
+  animationType: 0
+  avatarSetup: 0
+  userData:
+  assetBundleName:
+  assetBundleVariant:

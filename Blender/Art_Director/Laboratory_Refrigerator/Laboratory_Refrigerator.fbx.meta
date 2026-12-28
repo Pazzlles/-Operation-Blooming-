@@ -1,0 +1,282 @@
+fileFormatVersion: 2
+guid: f93ddf09cf9d599ab25b0631d9d5ef32
+ModelImporter:
+  serializedVersion: 24300
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Cool_Brushed_Silver
+    second: {fileID: 2100000, guid: 15493c28c2fc5f35be21d9a1b2e661c7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Deep_Navy_Anodized
+    second: {fileID: 2100000, guid: c2546967759c5df09c29764c99e10030, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Blue_Titanium
+    second: {fileID: 2100000, guid: db85643691925295924bb925db78c66b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Graphite_Gasket
+    second: {fileID: 2100000, guid: 0e3a82a021a757149872aeb6679ab2ca, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Polished_Steel_Edges
+    second: {fileID: 2100000, guid: 5705a51882715a5ea98c016137dd072d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Satin_Ceramic
+    second: {fileID: 2100000, guid: fbb0d09c585e5629a2cfc2c1fea6ec79, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Scarlet_Signal
+    second: {fileID: 2100000, guid: ba0d46fb24325001996e998feb155cdf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Blue_Guide
+    second: {fileID: 2100000, guid: 5b0d978b7fe25f8bbb8c515806c38604, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Cold_Storage_Display
+    second: {fileID: 2100000, guid: 88d697c6905f56fa94171fac47c1eca7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Refrigerator_Clear_Glass
+    second: {fileID: 2100000, guid: b39fd1ed8b5e5b02bf53695ffee2abd7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Cyan_Signal
+    second: {fileID: 2100000, guid: df1c733e813a55cc9a6d8e98cbc46aac, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Specimen_Clear_Glass
+    second: {fileID: 2100000, guid: 8622690ea0e4582e895cfe5bdf69d34a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Specimen_Label
+    second: {fileID: 2100000, guid: 544fb8e80f7d551198659925ef6c15df, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Specimen_Blue_Stem
+    second: {fileID: 2100000, guid: 7d4fe586d9085d098bbb7dffe039c672, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Specimen_Blue_Outer_Petals
+    second: {fileID: 2100000, guid: 01bc81af064856a4a950ea046d2a3935, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Specimen_Blue_Middle_Petals
+    second: {fileID: 2100000, guid: c53cd30a3a575b61af58974c8641ba1f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Specimen_Blue_Inner_Petals
+    second: {fileID: 2100000, guid: df06699753005a03a72aaae1989aa648, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Specimen_Blue_Leaves
+    second: {fileID: 2100000, guid: f78e315b7c3d561e9d6d36a66610be94, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Specimen_Blue_Pollen
+    second: {fileID: 2100000, guid: 7b493ef619465b66b711030a6bca77c6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Specimen_Green_Stem
+    second: {fileID: 2100000, guid: 2d637350f7bf560c954a303a602a4995, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Specimen_Green_Outer_Petals
+    second: {fileID: 2100000, guid: 47a9328fe5725f36b777c982ed7bce5c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Specimen_Green_Middle_Petals
+    second: {fileID: 2100000, guid: a04a265e37b85127956ebb8a9db1ac22, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Specimen_Green_Inner_Petals
+    second: {fileID: 2100000, guid: 2938641cbbc5531badabe8bb029242dc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Specimen_Green_Leaves
+    second: {fileID: 2100000, guid: a5678d2b9b945c2da3bcd4bcbc4791ad, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Specimen_Green_Pollen
+    second: {fileID: 2100000, guid: b88ff88f52515f589b0cf6e6b5b96994, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Specimen_Pink_Stem
+    second: {fileID: 2100000, guid: 8711e11d8e93504e8e15855537ec490b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Specimen_Pink_Outer_Petals
+    second: {fileID: 2100000, guid: 061ca67fe55c5bbd8c10ebe25258ada7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Specimen_Pink_Middle_Petals
+    second: {fileID: 2100000, guid: a25a8a8a3d4556f09871564225030322, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Specimen_Pink_Inner_Petals
+    second: {fileID: 2100000, guid: 96ded3157e7f5a0b8056e39370a9636c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Specimen_Pink_Leaves
+    second: {fileID: 2100000, guid: 8676f590b9c5528f819b7128401d61e4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Specimen_Pink_Pollen
+    second: {fileID: 2100000, guid: 0b8292c35c715f7097fb1257646f0ebf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Specimen_Purple_Stem
+    second: {fileID: 2100000, guid: ccb428ce279e576c86bae214c963efcc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Specimen_Purple_Outer_Petals
+    second: {fileID: 2100000, guid: 43a9821d43525742b5c9c0896316fe4f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Specimen_Purple_Middle_Petals
+    second: {fileID: 2100000, guid: 7006da1c8ebe527cb019496892c5e188, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Specimen_Purple_Inner_Petals
+    second: {fileID: 2100000, guid: 1822d202b7cc5d938ddb96dc93c9fd05, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Specimen_Purple_Leaves
+    second: {fileID: 2100000, guid: fa50b5bc62595d9e90e26d62fed67ca7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Specimen_Purple_Pollen
+    second: {fileID: 2100000, guid: ab0e424d30d058d6a0a1b6b3ecf2cb69, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Specimen_Red_Stem
+    second: {fileID: 2100000, guid: d4794f869c435bceb321834fcf6279cb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Specimen_Red_Outer_Petals
+    second: {fileID: 2100000, guid: 6fcdc556c66e5f07bd24ca9f304f7456, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Specimen_Red_Middle_Petals
+    second: {fileID: 2100000, guid: 840d634326da53aaaee71165538bc18f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Specimen_Red_Inner_Petals
+    second: {fileID: 2100000, guid: 8b32a802884c561f85de8ae64ca948e3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Specimen_Red_Leaves
+    second: {fileID: 2100000, guid: eea69906497e5053826f470826273ead, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Specimen_Red_Pollen
+    second: {fileID: 2100000, guid: 1b88bfea0f5c5dc2bc8e7dd804448c47, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Specimen_Yellow_Stem
+    second: {fileID: 2100000, guid: bfc45bae4b565d4dadfbce5084b6eeda, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Specimen_Yellow_Outer_Petals
+    second: {fileID: 2100000, guid: d9a9994bb3845ca4a51c487ed90869ae, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Specimen_Yellow_Middle_Petals
+    second: {fileID: 2100000, guid: 2b3d1946d54d56eab405ab947401ce2e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Specimen_Yellow_Inner_Petals
+    second: {fileID: 2100000, guid: 7bd45696c6b653988897656dddb04e77, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Specimen_Yellow_Leaves
+    second: {fileID: 2100000, guid: b0231a48ec7555039afbde0e743ab4de, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Specimen_Yellow_Pollen
+    second: {fileID: 2100000, guid: 4db8282faab95606a96004e9cba26d92, type: 2}
+  materials:
+    materialImportMode: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  meshes:
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    importCameras: 0
+    importLights: 0
+    bakeAxisConversion: 0
+    preserveHierarchy: 1
+    useFileScale: 1
+    useFileUnits: 1
+    importBlendShapes: 0
+    weldVertices: 1
+    indexFormat: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+  importAnimation: 0
+  animationType: 0
+  avatarSetup: 0
+  userData:
+  assetBundleName:
+  assetBundleVariant:

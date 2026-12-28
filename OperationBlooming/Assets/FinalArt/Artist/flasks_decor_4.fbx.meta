@@ -1,0 +1,93 @@
+fileFormatVersion: 2
+guid: bc859bee4a7f59fb8a5b62ea6e01e573
+ModelImporter:
+  serializedVersion: 24300
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Rack_Brushed_silver"
+    second: {fileID: 2100000, guid: dcdb5a2f1c4d599eb40c929791b2e4c1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Rack_Dark_panel"
+    second: {fileID: 2100000, guid: e7d5f62b8e265ee9a26bf9a0835859f2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Rack_Dark_steel"
+    second: {fileID: 2100000, guid: aa84915ba2b05a87a05b709ae6408746, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Sample_Amber"
+    second: {fileID: 2100000, guid: 6a0ec678f0625d3a974cd2a25ecc696e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Sample_Citron"
+    second: {fileID: 2100000, guid: bf4d2f6731905f40b302e314c9d40e4a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Sample_Lime"
+    second: {fileID: 2100000, guid: f1c7bfc8d69a53c8b60a3982266b2076, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Sample_Ruby"
+    second: {fileID: 2100000, guid: 6ef168ba02b35fdb9eb1198f933b8d9f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Sample_Scarlet"
+    second: {fileID: 2100000, guid: aa1d9e3634d3582a8652c3ef31b958eb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Sample_Vermilion"
+    second: {fileID: 2100000, guid: a9d3314aceb25c9388523c4535c0fa5e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Tube_Clear_wall"
+    second: {fileID: 2100000, guid: 7b7cca4c46565cd1a03e652829f53416, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Tube_Polished_open_rim"
+    second: {fileID: 2100000, guid: 578171a28b7e59eb914f9bc6c0de9489, type: 2}
+  materials:
+    materialImportMode: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  meshes:
+    fileIdsGeneration: 2
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    importCameras: 0
+    importLights: 0
+    bakeAxisConversion: 0
+    preserveHierarchy: 1
+    useFileScale: 1
+    useFileUnits: 1
+    importBlendShapes: 0
+    weldVertices: 1
+    indexFormat: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+  importAnimation: 0
+  animationType: 0
+  avatarSetup: 0
+  userData:
+  assetBundleName:
+  assetBundleVariant:

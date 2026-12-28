@@ -1,0 +1,87 @@
+fileFormatVersion: 2
+guid: 1dd9ad3db545569c863f75e387b409af
+ModelImporter:
+  serializedVersion: 24300
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Wall_Steel_Reveal
+    second: {fileID: 2100000, guid: a1e8725d19d35a1ba72cd7b9e6c1722d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Wall_Satin_Silver
+    second: {fileID: 2100000, guid: 1f745503634e53c0a276876367782745, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Deep_Navy_Anodized
+    second: {fileID: 2100000, guid: c2546967759c5df09c29764c99e10030, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Lab_Access_Display
+    second: {fileID: 2100000, guid: d0f38175c8c65ce69220564aca2ade44, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Door_Panel_Slate
+    second: {fileID: 2100000, guid: 2576ba52cc2f5f7ca943088715959172, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Door_Slim_Scarlet
+    second: {fileID: 2100000, guid: 97e410485b2158d5b47a1c4f6e036bde, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Door_Inset_Cyan
+    second: {fileID: 2100000, guid: 2140c928abf9554b924026fc6a320309, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Polished_Steel_Edges
+    second: {fileID: 2100000, guid: 5705a51882715a5ea98c016137dd072d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Graphite_Gasket
+    second: {fileID: 2100000, guid: 0e3a82a021a757149872aeb6679ab2ca, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OB_Door_Brushed_Leaf
+    second: {fileID: 2100000, guid: f90848a5b6a5536a922e7196e96160aa, type: 2}
+  materials:
+    materialImportMode: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  meshes:
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    importCameras: 0
+    importLights: 0
+    bakeAxisConversion: 0
+    preserveHierarchy: 1
+    useFileScale: 1
+    useFileUnits: 1
+    importBlendShapes: 0
+    weldVertices: 1
+    indexFormat: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+  importAnimation: 0
+  animationType: 0
+  avatarSetup: 0
+  userData:
+  assetBundleName:
+  assetBundleVariant:

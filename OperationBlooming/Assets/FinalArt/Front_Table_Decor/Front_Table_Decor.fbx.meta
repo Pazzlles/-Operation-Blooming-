@@ -1,0 +1,123 @@
+fileFormatVersion: 2
+guid: 4107c8e406c9571c8d3a8d3674460c0a
+ModelImporter:
+  serializedVersion: 24300
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Brushed_Silver"
+    second: {fileID: 2100000, guid: 30322839d7a15333aca2244be680d72b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Clipboard_Print"
+    second: {fileID: 2100000, guid: d106fde664d555148e3f3ecd6860f616, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Cool_Ceramic"
+    second: {fileID: 2100000, guid: 71dbe2d6d3b5512ea4ecd303ea1fb80c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Graphite_Insert"
+    second: {fileID: 2100000, guid: bb7e642db7c959678e0c106a480bb920, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Night_Blue_Anodized"
+    second: {fileID: 2100000, guid: 6f2d8d658b1c5e988d0526c6a1377466, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Paper_Edges"
+    second: {fileID: 2100000, guid: 9f77aba64634588fb31ca77d248e5326, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Paper_Warm_Edges"
+    second: {fileID: 2100000, guid: 104aebae421d563fafd75c26f1fa7883, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Pen_Cyan_Accent"
+    second: {fileID: 2100000, guid: 90fa96125ecf567d807c1a594e404155, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Pen_Gunmetal"
+    second: {fileID: 2100000, guid: a83325a016c05811ba9b4e347d5cd78e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Polished_Edge"
+    second: {fileID: 2100000, guid: c54ed6939fd25a3f9c72a15afd958bcf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Rack_Identification_Plate"
+    second: {fileID: 2100000, guid: 73ef1f987db156b3b80615305ec7f955, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Safety_Red"
+    second: {fileID: 2100000, guid: 9d3d506920825922b60401705cc6388a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Scale_Display_Glass"
+    second: {fileID: 2100000, guid: 0bd0bcd3a2385a64ab195b57da0de142, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Signal_Cyan"
+    second: {fileID: 2100000, guid: d6f3d927b11d559e963b97d0394b265f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Slate_Rubber"
+    second: {fileID: 2100000, guid: 5baac7ab549f52f89fbab2628481677d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Stainless_Platform"
+    second: {fileID: 2100000, guid: 2b6b6f78c644512baae3c84256c64f17, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Tip_Translucent_Blue"
+    second: {fileID: 2100000, guid: a4b6c4724df05c539e45f4c82d96c314, type: 2}
+  materials:
+    materialImportMode: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  meshes:
+    fileIdsGeneration: 2
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    importCameras: 0
+    importLights: 0
+    bakeAxisConversion: 0
+    preserveHierarchy: 1
+    useFileScale: 1
+    useFileUnits: 1
+    importBlendShapes: 0
+    weldVertices: 1
+    indexFormat: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+  importAnimation: 0
+  animationType: 0
+  avatarSetup: 0
+  userData:
+  assetBundleName:
+  assetBundleVariant:

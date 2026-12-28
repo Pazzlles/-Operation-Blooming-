@@ -1,0 +1,88 @@
+fileFormatVersion: 2
+guid: 2a9cb0e8c8805814b401999c192fd9d9
+ModelImporter:
+  serializedVersion: 24300
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Rack_Charcoal_rubber"
+    second: {fileID: 2100000, guid: 2d55c3f85adb5326bef3050d6a102b59, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Rack_Cold_satin_silver"
+    second: {fileID: 2100000, guid: f3db9ca9ffc451839500fecdfa318739, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Rack_Satin_steel"
+    second: {fileID: 2100000, guid: 3732211377dd5cb9af9958bc580c6636, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Sample_Amber"
+    second: {fileID: 2100000, guid: 51abd681702d59cc82ff12a8dbc6b4f4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Sample_Blue"
+    second: {fileID: 2100000, guid: e1498354661a592d9d6ad9a292346de2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Sample_Coral"
+    second: {fileID: 2100000, guid: fd4e521c79825bcb84af102eb81ed25a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Sample_Jade"
+    second: {fileID: 2100000, guid: 487ce6676dba5c4b9c2f3f4af08a0910, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Sample_Orchid"
+    second: {fileID: 2100000, guid: b4be1b9daead5ed7844f36e4bbe272b2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Tube_Clear_glass_wall"
+    second: {fileID: 2100000, guid: c5dfbcbd44b856f8a9ffd357ec5dfe47, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Tube_Polished_open_rim"
+    second: {fileID: 2100000, guid: 578171a28b7e59eb914f9bc6c0de9489, type: 2}
+  materials:
+    materialImportMode: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  meshes:
+    fileIdsGeneration: 2
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    importCameras: 0
+    importLights: 0
+    bakeAxisConversion: 0
+    preserveHierarchy: 1
+    useFileScale: 1
+    useFileUnits: 1
+    importBlendShapes: 0
+    weldVertices: 1
+    indexFormat: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+  importAnimation: 0
+  animationType: 0
+  avatarSetup: 0
+  userData:
+  assetBundleName:
+  assetBundleVariant:
