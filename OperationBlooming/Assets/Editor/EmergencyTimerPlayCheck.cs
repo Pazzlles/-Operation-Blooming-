@@ -18,7 +18,12 @@ public static class EmergencyTimerPlayCheck
     private static float almostOutFirst = -1f;
     private static float almostOutLast;
     private static bool sawFade;
-    private static bool capturedMidFade;
+    private static bool sawBlur;
+    private static bool sawAudioFade;
+    private static AudioSource siren;
+    private static AudioSource ticking;
+    private static GameObject leftController;
+    private static GameObject rightController;
     private static float resultVisibleAt = -1f;
     private static double started;
 
@@ -51,9 +56,20 @@ public static class EmergencyTimerPlayCheck
                 if (Camera.main == null)
                     throw new Exception("No tagged player camera for the HUD.");
                 started = EditorApplication.timeSinceStartup;
+                siren = UnityEngine.Object.FindFirstObjectByType<SirenSound>().audioSource;
+                ticking = UnityEngine.Object.FindFirstObjectByType<ClockTick>().audioSource;
+                var rig = UnityEngine.Object.FindFirstObjectByType<UnityEngine.XR.Interaction.Toolkit.Inputs.XRInputModalityManager>();
+                leftController = rig.leftController;
+                rightController = rig.rightController;
+                if (!leftController || !rightController) throw new Exception("Missing controllers");
                 Time.timeScale = 6f;
             }
 
+            if (timer.HasFinished && siren.volume is > .05f and < .95f && ticking.volume is > 0f and < .5f)
+                sawAudioFade = true;
+            var blur = Camera.main.transform.Find("Result blur");
+            if (blur != null && blur.GetComponent<UnityEngine.UI.RawImage>().color.a >= 1f)
+                sawBlur = true;
             var hud = Camera.main.transform.Find("Emergency Player HUD");
             var message = hud == null ? null : hud.GetComponentInChildren<TMP_Text>();
             if (message != null && hud.gameObject.activeInHierarchy)
@@ -77,34 +93,33 @@ public static class EmergencyTimerPlayCheck
                     var caption = hud.Find("Result caption").GetComponent<TMP_Text>();
                     if (!timer.HasFinished || hud.localPosition.y != 0f || message.color.r < .95f ||
                         message.color.g >= .35f || message.color.b >= .35f || caption.color != message.color ||
-                        caption.text != "TIME'S UP" || !caption.gameObject.activeSelf ||
-                        message.fontSize != 204f || caption.fontSize != 92f)
+                        caption.text != "Time has run out" || !caption.gameObject.activeSelf ||
+                        message.fontSize != 168f || caption.fontSize != 92f)
                         throw new Exception("Wrong result timing, layout or color.");
                     if (resultVisibleAt < 0f)
                     {
-                        CaptureHud("expired", message);
-                        CaptureHud("expired-angled-view", message, 36f);
                         resultVisibleAt = Time.unscaledTime;
                     }
                     float alpha = hud.GetComponent<CanvasGroup>().alpha;
                     if (alpha is > 0f and < .95f)
                         sawFade = true;
-                    if (!capturedMidFade && alpha is > .25f and < .62f)
-                    {
-                        CaptureHud("expired-mid-fade", message);
-                        capturedMidFade = true;
-                    }
                 }
             }
 
             if (timer.HasFinished && resultVisibleAt >= 0f && Time.unscaledTime - resultVisibleAt > 6.2f)
             {
-                if (!sawHurry || !sawAlmostOut || !sawFade || !capturedMidFade || hud.gameObject.activeSelf ||
-                    timer.timeLabel.text != "00:00" || timer.RemainingSeconds != 0f || Time.timeScale != 6f)
-                    throw new Exception("Warning colors, gradual fade, final zero or continuing play failed.");
+                if (!sawHurry || !sawAlmostOut || !sawFade || !sawBlur || !hud.gameObject.activeSelf ||
+                    timer.timeLabel.text != "00:00" || timer.RemainingSeconds != 0f || Time.timeScale != 0f)
+                    throw new Exception("Warning colors, fade, final zero or paused result failed.");
+                if (!sawAudioFade || siren.isPlaying || ticking.isPlaying || siren.volume != 0 || ticking.volume != 0)
+                    throw new Exception("Timer audio failed to fade and stop.");
+                if (leftController.activeInHierarchy || rightController.activeInHierarchy)
+                    throw new Exception("Controller visuals still active.");
+                CaptureHud("expired", message);
+                CaptureHud("expired-angled-view", message, 36f);
                 CheckWarningWindow("HURRY UP", hurryFirst, hurryLast, 30f);
                 CheckWarningWindow("TIME IS ALMOST UP", almostOutFirst, almostOutLast, 15f);
-                Debug.Log($"TIMER91_PASS: 01:30; warnings observed from {hurryFirst:F2} to {hurryLast:F2} and {almostOutFirst:F2} to {almostOutLast:F2}; gradual fade, zero held, play continued.");
+                Debug.Log($"TIMER91_PASS: 01:30; warnings observed from {hurryFirst:F2} to {hurryLast:F2} and {almostOutFirst:F2} to {almostOutLast:F2}; blur, zero held, persistent result.");
                 Finish(0);
             }
             else if (EditorApplication.timeSinceStartup - started > 65)
@@ -127,7 +142,7 @@ public static class EmergencyTimerPlayCheck
             throw new Exception($"Unexpected warning timing for {message}: {start:F2} to {end:F2}.");
     }
 
-    private static void CaptureHud(string state, TMP_Text message, float cameraYaw = 0f)
+    internal static void CaptureHud(string state, TMP_Text message, float cameraYaw = 0f)
     {
         Canvas.ForceUpdateCanvases();
         var hud = message.GetComponentInParent<Canvas>();
@@ -149,6 +164,12 @@ public static class EmergencyTimerPlayCheck
             }
         }
 
+        CaptureView(state, cameraYaw);
+    }
+
+    internal static void CaptureView(string state, float cameraYaw = 0f)
+    {
+        var camera = Camera.main;
         string output = Environment.GetEnvironmentVariable("BLOOMING_TIMER_OUTPUT");
         if (string.IsNullOrEmpty(output) || SystemInfo.graphicsDeviceType == GraphicsDeviceType.Null)
             return;

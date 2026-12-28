@@ -4932,6 +4932,96 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &1974011000 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2056162047959126228, guid: 02bbfd6cc1470ee46bd1548b18ec7753, type: 3}
+  m_PrefabInstance: {fileID: 590252289846906821}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eb3d9ae484ec7f3478873df8569c4d5a, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::EmergencyCountdown
+--- !u!1 &1974011001
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1974011002}
+  - component: {fileID: 1974011003}
+  - component: {fileID: 1974011004}
+  - component: {fileID: 1974011007}
+  m_Layer: 0
+  m_Name: GameResultController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1974011002
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1974011001}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1974011007
+MonoBehaviour:
+  m_GameObject: {fileID: 1974011001}
+  m_Enabled: 1
+  m_Script: {fileID: 11500000, guid: 535937c33ce343509a04003b4cd8a4cc, type: 3}
+  m_EditorClassIdentifier: Assembly-CSharp::LaptopControls
+  body: {fileID: 186394354}
+--- !u!114 &1974011003
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1974011001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8c260dd78de94c5b925df889712611ba, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::GameResultController
+  timer: {fileID: 1974011000}
+  siren: {fileID: 21732682}
+  ticking: {fileID: 122066299}
+  onVictory:
+    m_PersistentCalls:
+      m_Calls: []
+  onRecipeDefeat:
+    m_PersistentCalls:
+      m_Calls: []
+  onTimeoutDefeat:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &1974011004
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1974011001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df81335424b14ea995410cdc1397fd54, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::GameResultUI
+  blurShader: {fileID: 4800000, guid: 46b44502a22a4a078340c866b3fe8267, type: 3}
+  fadeSeconds: 0.7
 --- !u!1 &2092139007
 GameObject:
   m_ObjectHideFlags: 0
@@ -5029,6 +5119,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 6900676903622151380, guid: 58d0a4ac86f2348deb02f3880c71378e, type: 3}
+      propertyPath: m_UsePointAndClick
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6900676903622151380, guid: 58d0a4ac86f2348deb02f3880c71378e, type: 3}
       propertyPath: m_MouseScrollRotateSensitivity
       value: 0
@@ -5156,15 +5250,55 @@ PrefabInstance:
       objectReference: {fileID: 201150392}
     - target: {fileID: 7581408406358145160, guid: eb230aeb144cc524c9b913c2d3c4793c, type: 3}
       propertyPath: minSampleMl
-      value: 100
+      value: 30
       objectReference: {fileID: 0}
     - target: {fileID: 7581408406358145160, guid: eb230aeb144cc524c9b913c2d3c4793c, type: 3}
       propertyPath: onCorrect.m_PersistentCalls.m_Calls.Array.size
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7581408406358145160, guid: eb230aeb144cc524c9b913c2d3c4793c, type: 3}
+      propertyPath: onIncorrect.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7581408406358145160, guid: eb230aeb144cc524c9b913c2d3c4793c, type: 3}
+      propertyPath: onCorrect.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7581408406358145160, guid: eb230aeb144cc524c9b913c2d3c4793c, type: 3}
+      propertyPath: onCorrect.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value:
+      objectReference: {fileID: 1974011003}
+    - target: {fileID: 7581408406358145160, guid: eb230aeb144cc524c9b913c2d3c4793c, type: 3}
+      propertyPath: onIncorrect.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7581408406358145160, guid: eb230aeb144cc524c9b913c2d3c4793c, type: 3}
+      propertyPath: onIncorrect.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value:
+      objectReference: {fileID: 1974011003}
+    - target: {fileID: 7581408406358145160, guid: eb230aeb144cc524c9b913c2d3c4793c, type: 3}
       propertyPath: onCorrect.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
       value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7581408406358145160, guid: eb230aeb144cc524c9b913c2d3c4793c, type: 3}
+      propertyPath: onCorrect.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: Win
+      objectReference: {fileID: 0}
+    - target: {fileID: 7581408406358145160, guid: eb230aeb144cc524c9b913c2d3c4793c, type: 3}
+      propertyPath: onIncorrect.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7581408406358145160, guid: eb230aeb144cc524c9b913c2d3c4793c, type: 3}
+      propertyPath: onIncorrect.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: LoseByRecipe
+      objectReference: {fileID: 0}
+    - target: {fileID: 7581408406358145160, guid: eb230aeb144cc524c9b913c2d3c4793c, type: 3}
+      propertyPath: onCorrect.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: GameResultController, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 7581408406358145160, guid: eb230aeb144cc524c9b913c2d3c4793c, type: 3}
+      propertyPath: onIncorrect.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: GameResultController, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 8331442626008793059, guid: eb230aeb144cc524c9b913c2d3c4793c, type: 3}
       propertyPath: m_Name
@@ -6432,3 +6566,4 @@ SceneRoots:
   - {fileID: 1493845174}
   - {fileID: 122066301}
   - {fileID: 21732684}
+  - {fileID: 1974011002}

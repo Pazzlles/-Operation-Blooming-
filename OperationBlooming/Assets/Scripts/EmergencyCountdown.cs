@@ -8,13 +8,10 @@ public sealed class EmergencyCountdown : MonoBehaviour
     private const float AlmostOutAt = 15f;
     private const float WarningDuration = 6f;
     private const float CriticalDisplayAt = 10f;
-    private const float ResultHold = 2f;
-    private const float ResultFade = 4f;
     private static readonly Color Amber = new Color(1f, .67f, .19f);
     private static readonly Color Red = new Color(1f, .28f, .24f);
     private static readonly Color HurryColor = new Color(.49f, .91f, 1f);
     private static readonly Color AlmostOutColor = new Color(1f, .83f, .10f);
-    private static readonly Color FailureColor = new Color(1f, .25f, .27f);
     private static readonly Color HudOutline = new Color(.012f, .018f, .032f);
     private const float HudOutlineWidth = .38f;
     private const float ResultTextScale = 2f;
@@ -26,7 +23,7 @@ public sealed class EmergencyCountdown : MonoBehaviour
     public Image warningLine;
     [SerializeField] private Shader hudOverlayShader;
 
-    private float finishedAt;
+    private bool stopped;
     private CanvasGroup playerHud;
     private TextMeshProUGUI playerMessage;
     private TextMeshProUGUI playerCaption;
@@ -44,23 +41,31 @@ public sealed class EmergencyCountdown : MonoBehaviour
 
     private void Update()
     {
-        if (!HasFinished)
+        if (!stopped && !HasFinished)
         {
             RemainingSeconds = Mathf.Max(0f, RemainingSeconds - Time.deltaTime);
-            if (HasFinished)
-                finishedAt = Time.unscaledTime;
             RefreshDisplay();
         }
     }
 
+    public void StopCountdown()
+    {
+        stopped = true;
+        if (playerHud != null) playerHud.gameObject.SetActive(false);
+    }
+
+    public void ShowResult(string title, string caption, Color color, float alpha)
+    {
+        ShowPlayerMessage(title, color, alpha, true);
+        if (playerCaption == null) return;
+        playerCaption.text = caption;
+        playerCaption.color = color;
+    }
+
     private void LateUpdate()
     {
-        if (HasFinished)
-        {
-            float alpha = 1f - Mathf.Clamp01((Time.unscaledTime - finishedAt - ResultHold) / ResultFade);
-            ShowPlayerMessage("MISSION FAILED", FailureColor, alpha, true);
-        }
-        else if (InWarningWindow(AlmostOutAt))
+        if (stopped) return;
+        if (InWarningWindow(AlmostOutAt))
         {
             ShowPlayerMessage("TIME IS ALMOST UP", AlmostOutColor, 1f, false);
         }
@@ -107,8 +112,8 @@ public sealed class EmergencyCountdown : MonoBehaviour
             ? new Vector2(1040f, 236f) * ResultTextScale
             : new Vector2(1540f, 168f);
         playerHud.alpha = alpha;
-        playerMessage.rectTransform.anchorMax = new Vector2(1f, centered ? .67f : 1f);
-        playerMessage.fontSize = centered ? 102f * ResultTextScale : 102f;
+        playerMessage.rectTransform.anchorMin = new Vector2(0f, centered ? .34f : 0f);
+        playerMessage.fontSize = centered ? 84f * ResultTextScale : 102f;
         playerMessage.characterSpacing = centered ? 1.4f : 1.8f;
         playerMessage.color = color;
         playerMessage.text = message;
@@ -146,12 +151,9 @@ public sealed class EmergencyCountdown : MonoBehaviour
         playerCaption = CreateHudText(root, "Result caption");
         playerCaption.fontSharedMaterial = hudTextMaterial;
         playerCaption.UpdateMeshPadding();
-        playerCaption.rectTransform.anchorMin = new Vector2(0f, .67f);
-        playerCaption.rectTransform.anchorMax = new Vector2(1f, .97f);
+        playerCaption.rectTransform.anchorMax = new Vector2(1f, .34f);
         playerCaption.fontSize = 46f * ResultTextScale;
         playerCaption.characterSpacing = 4f;
-        playerCaption.color = FailureColor;
-        playerCaption.text = "TIME'S UP";
     }
 
     private TextMeshProUGUI CreateHudText(GameObject root, string name)
