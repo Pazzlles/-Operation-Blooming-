@@ -1,0 +1,68 @@
+fileFormatVersion: 2
+guid: 6eb73fed877357c69da59eb82c745b75
+ModelImporter:
+  serializedVersion: 24300
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Dark_steel"
+    second: {fileID: 2100000, guid: d3125e1d88275e16a7085af0cc769e42, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Frosted_blue_glass"
+    second: {fileID: 2100000, guid: 37532e2aceaf5ef59e47fe1e40c2f2fe, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Frosted_opal_glass"
+    second: {fileID: 2100000, guid: 360639ec832454ccb0875af9bb564ccf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Graphite_polymer"
+    second: {fileID: 2100000, guid: 50709b3e10c25f8cb6bc8650ad2edd0b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Polished_alloy"
+    second: {fileID: 2100000, guid: 6b0a3991f4ac5c0db23b5205db0deccc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Satin_titanium"
+    second: {fileID: 2100000, guid: 4f11d5fd9d955c2da4d6006aad9391f6, type: 2}
+  materials:
+    materialImportMode: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  meshes:
+    fileIdsGeneration: 2
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    importCameras: 0
+    importLights: 0
+    bakeAxisConversion: 0
+    preserveHierarchy: 1
+    useFileScale: 1
+    useFileUnits: 1
+    importBlendShapes: 0
+    weldVertices: 1
+    indexFormat: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+  importAnimation: 0
+  animationType: 0
+  avatarSetup: 0
+  userData:
+  assetBundleName:
+  assetBundleVariant:
